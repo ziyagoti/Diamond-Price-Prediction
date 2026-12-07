@@ -43,9 +43,44 @@ st.markdown("""
     color: #17202A;
 }
 
+/* Main Heading */
+h1 {
+    color: #0077B6;
+    text-align: center;
+}
+
+/* Sub Headings */
+h2, h3 {
+    color: #023E8A;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #0077B6;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 8px 20px;
+}
+
+/* Button Hover */
+.stButton > button:hover {
+    background-color: #023E8A;
+    color: white;
+}
+
+/* Input Boxes */
+.stNumberInput input {
+    border-radius: 8px;
+}
+
+/* Select Boxes */
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
 </style>
 """, unsafe_allow_html=True)
-
 @st.cache_data()
 def get_data():
     df = pd.read_csv("diamonds.csv")
