@@ -42,7 +42,6 @@ st.markdown("<h1 style='text-align: center; color: red;'>REPORT 📝</h1>", unsa
 ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 now = datetime.datetime.now(ist)
 hour = now.hour
-hour = now.hour
 if hour < 12:
     greeting = "Good morning"
 elif hour < 17:
