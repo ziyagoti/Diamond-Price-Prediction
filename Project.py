@@ -25,7 +25,26 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error, mean_absolu
 
 
 st.set_page_config(layout="wide")
+st.markdown("""
+<style>
 
+/* Main Background */
+.stApp {
+    background-color: #F0F8FF;
+}
+
+/* Sidebar Background */
+[data-testid="stSidebar"] {
+    background-color: #D6EAF8;
+}
+
+/* Sidebar Text */
+[data-testid="stSidebar"] * {
+    color: #17202A;
+}
+
+</style>
+""", unsafe_allow_html=True)
 
 @st.cache_data()
 def get_data():
