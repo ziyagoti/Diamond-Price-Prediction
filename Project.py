@@ -35,7 +35,25 @@ def get_data():
 Data = get_data()
 
 ## Title
-st.markdown("<h1 style='text-align: center; color: red;'>REPORT 📝</h1>", unsafe_allow_html=True)
+## Project Title
+
+st.markdown(
+    "<h1 style='text-align: center; color: #00A6A6;'>💎 Diamond Price Prediction</h1>",
+    unsafe_allow_html=True
+)
+
+st.markdown(
+    "<h3 style='text-align: center;'>Machine Learning Based Web Application</h3>",
+    unsafe_allow_html=True
+)
+
+st.markdown(
+    "<p style='text-align: center;'>Predict Diamond Prices Using Machine Learning</p>",
+    unsafe_allow_html=True
+)
+
+st.markdown("---")
+# st.markdown("<h1 style='text-align: center; color: red;'>REPORT 📝</h1>", unsafe_allow_html=True)
 
 
 ## Greeting
